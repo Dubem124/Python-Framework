@@ -1,0 +1,34 @@
+# COVID-19 Metadata Analysis Project
+
+## Overview
+This project analyzed the CORD-19 metadata dataset to understand trends in COVID-19 research publications.
+
+## Tools Used
+- Python (Pandas, Matplotlib)
+- Jupyter / VS Code
+- CSV files for data storage
+
+## Data Preparation
+The dataset was cleaned by removing duplicates, handling missing values, and fixing date formats.
+
+## Key Insights
+- Publications peaked between 2020–2021.
+- Most papers were published in a few major journals.
+- Common keywords in titles include "covid", "infection", and "treatment".
+- Research activity declined slightly after 2022.
+
+## Visualizations
+- Bar chart of top journals
+- Line chart showing publication trend by year
+
+## Outputs
+- `metadata_cleaned.csv` — cleaned dataset  
+- `publication_trends.csv` — yearly publication trend data
+
+## Conclusion
+The dataset reflects the global scientific response to COVID-19, showing how research surged rapidly during the pandemic.
+
+## Next Steps
+- Analyze abstracts using NLP for topic modeling  
+- Visualize collaboration networks between authors  
+- Build an interactive dashboard using Streamlit
